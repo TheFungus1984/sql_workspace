@@ -1,0 +1,4 @@
+description = "Author or configure a custom writing voice for Lathe tutorials."
+prompt = """
+Invoke the lathe-voice skill to author or configure a custom writing voice preset.
+"""

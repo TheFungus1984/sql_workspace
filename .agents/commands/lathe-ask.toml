@@ -1,0 +1,4 @@
+description = "Answer a reader's question about a specific part of a Lathe tutorial."
+prompt = """
+Invoke the lathe-ask skill to answer a question about a Lathe tutorial part.
+"""

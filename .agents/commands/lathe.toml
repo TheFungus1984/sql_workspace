@@ -1,0 +1,4 @@
+description = "Generate hands-on technical tutorials for any topic on demand."
+prompt = """
+Invoke the lathe skill to generate a hands-on technical tutorial for the topic specified.
+"""

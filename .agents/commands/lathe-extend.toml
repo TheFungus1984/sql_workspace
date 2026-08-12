@@ -1,0 +1,4 @@
+description = "Write the next part of an existing Lathe tutorial."
+prompt = """
+Invoke the lathe-extend skill to write the next part of an existing Lathe tutorial.
+"""

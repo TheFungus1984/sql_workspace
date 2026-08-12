@@ -1,0 +1,4 @@
+description = "Run the Lathe worker loop so web UI buttons drive work directly in session."
+prompt = """
+Invoke the lathe-work skill to start the Lathe worker loop.
+"""

@@ -1,0 +1,4 @@
+description = "Pick or backfill search tags on a stored Lathe tutorial."
+prompt = """
+Invoke the lathe-tag skill to select or backfill search tags for a Lathe tutorial.
+"""

@@ -1,0 +1,4 @@
+description = "Verify that a stored Lathe tutorial works end-to-end in a fresh scratch directory."
+prompt = """
+Invoke the lathe-verify skill to test and verify a Lathe tutorial end to end.
+"""
