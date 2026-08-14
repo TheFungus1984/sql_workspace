@@ -1,0 +1,42 @@
+-- CREATE DATABASE shipmesh_db CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci;
+-- USE shipmesh_db;
+-- CREATE TABLE merchants (
+--     merchant_id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+--     company_name VARCHAR(128) NOT NULL,
+--     status ENUM('active', 'suspended', 'pending') NOT NULL DEFAULT 'pending',
+--     created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+-- ) ENGINE=InnoDB;
+-- CREATE TABLE orders (
+--     order_id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+--     merchant_id BIGINT UNSIGNED NOT NULL,
+--     customer_email VARCHAR(255) NOT NULL,
+--     total_cents INT UNSIGNED NOT NULL,
+--     order_status VARCHAR(32) NOT NULL DEFAULT 'placed',
+--     created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+--     CONSTRAINT fk_orders_merchant FOREIGN KEY (merchant_id) REFERENCES merchants (merchant_id) ON DELETE RESTRICT
+-- ) ENGINE=InnoDB;
+-- INSERT INTO merchants (company_name, status) VALUES 
+-- ('Apex Tools', 'active'),
+-- ('Beacon Supplies', 'active');
+
+-- INSERT INTO orders (merchant_id, customer_email, total_cents, order_status) VALUES
+-- (1, 'alice@example.com', 4999, 'shipped'),
+-- (1, 'bob@example.com', 12500, 'placed'),
+-- (2, 'alice@example.com', 8900, 'processing'),
+-- (2, 'charlie@example.com', 3200, 'shipped');
+-- explain analyze select * from orders where order_status = 'shipped';
+-- CREATE INDEX idx_orders_customer_email ON orders (customer_email);
+
+-- START TRANSACTION;
+
+-- INSERT INTO orders (merchant_id, customer_email, total_cents, order_status)
+-- VALUES (1, 'david@example.com', 7500, 'placed');
+
+-- -- Imagine business validation passes here
+-- COMMIT;
+-- start transaction;
+-- insert into merchants(company_name, status)
+-- values('Andrew Electronics', 'active');
+-- select * from merchants;
+-- start transaction;
+-- create index idx_order_status on orders(merchant_id, order_status);
